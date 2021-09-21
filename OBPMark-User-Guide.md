@@ -1,5 +1,3 @@
-# OBPMark User Guide
-
 ## Build Instructions
 The entire set of benchmarks can be built by invoking the Makefile in the top src/ directory, or by invoking the individual Makefiles in each of the src sub-directories.
 
