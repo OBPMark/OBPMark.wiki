@@ -1,10 +1,10 @@
-### Top-Level Folders
+## Top-Level Folders
 The following folders are in the repository: 
 
 	docs/	The TeX files for building the OBPMark specification. 
 	src/	Source files for each of the benchmarks. 
 
-### Benchmark Folders
+## Benchmark Folders
 The benchmarks are organised in the following structure ("Public Beta" current status also shown): 
 
 	src/1.1-image/				-- Available in C (sequential), OpenMP, OpenCL and CUDA.
