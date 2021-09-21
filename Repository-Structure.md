@@ -5,7 +5,7 @@ The following folders are in the repository:
 	src/	Source files for each of the benchmarks. 
 
 ## Benchmark Folders
-The benchmarks are organised in the following structure ("Public Beta" current status also shown): 
+The benchmarks are organised in the following structure: 
 
 	src/1.1-image/
 	src/1.2-radar/
