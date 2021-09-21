@@ -17,7 +17,7 @@ Use of parallelisation schemes can be done by specifying the target framework fo
 make openmp \
 make opencl \
 make cuda \
-(make hip) \
+(make hip)
 
 ## Run Instructions
 After successful build, binary executables can be found in the bin folder in each benchmark directory.
