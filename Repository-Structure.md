@@ -25,6 +25,8 @@ The benchmarks are organised in the following structure:
 ## Benchmark source folder structure
 Each benchmark source folder contains has the following structure:
 
+	README			Basic readme file for benchmark. 
+	Makefile		Benchmark main Makefile, with reference to the top-level OBPMark Makefile.
 	include/		Common header files
 	src/			Source code
 	src/ports/cpu/		Sequential C implementation for single-core CPUs. Normally the "golden reference".
