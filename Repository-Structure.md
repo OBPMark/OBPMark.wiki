@@ -1,10 +1,11 @@
-## Top-Level Folders
+## Top-level folders
 The following folders are in the repository: 
 
 	docs/	The TeX files for building the OBPMark specification. 
 	src/	Source files for each of the benchmarks. 
+	data/	Contains the input and verification data for each benchmark.
 
-## Benchmark Folders
+## Benchmark folders
 The benchmarks are organised in the following structure: 
 
 	src/1.1-image/
@@ -20,3 +21,18 @@ The benchmarks are organised in the following structure:
 	src/5.1-object_detection/
 	src/5.2-cloud_screening/
 	src/common/
+
+## Benchmark source folder structure
+Each benchmark source folder contains has the following structure:
+
+	include/		Common header files
+	src/			Source code
+	src/ports/cpu/		Sequential C implementation for single-core CPUs. Normally the "golden reference".
+
+Additional, pending on the porting status, the benchmark may have source sub-folders for additional ported versions:
+
+	src/ports/openmp/ 	OpenMP parallel version for CPUs and GPUs.
+	src/ports/opencl/	OpenCL parallel version for GPUs.
+	src/ports/cuda/		CUDA parallel versions for GPUs.
+	src/ports/hip/		HIP parallel versions.
+
