@@ -29,23 +29,10 @@ TBA.
 ### Benchmark #3.1: AES Encryption
 TBA.
 
-## Benchmark #4: Processing Building Blocks
+## Benchmark #4: Signal Processing 
 TBA.
 
-### Benchmark #4.1: FIR Filter
-TBA.
-
-### Benchmark #4.2: FFT Processing
-TBA.
-
-### Benchmark #4.3: Matrix Multiplication
-TBA.
-
-## Benchmark #5: Machine Learning Inference
-TBA.
-
-### Benchmark #5.1: Object Detection
-TBA.
-
-### Benchmark #5.2: Cloud Screening
+### Benchmark #4.1: DVB-S2X Modulation 
 TBA. 
+
+### Benchmark #4.2: DVB-S2X Demodulation
