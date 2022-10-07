@@ -4,6 +4,8 @@ The following folders are in the repository:
 	docs/	The TeX files for building the OBPMark specification. 
 	src/	Source files for each of the benchmarks. 
 	data/	Contains the input and verification data for each benchmark.
+	config/ Contains the configuration values for the different code compilations.
+	tools/ Tool folder containing useful programs to be use for development, verification and testing of the OBPMark benchmark.
 
 ## Benchmark folders
 The benchmarks are organised in the following structure: 
@@ -12,14 +14,10 @@ The benchmarks are organised in the following structure:
 	src/1.2-radar/
 	src/2.1-data_compression/
 	src/2.2-image_compression/
-	src/2.3-hyperspectral_compression/
+	src/2.3-hyperspectral_compression/   -- TBA.
 	src/3.1-aes_encryption/
-	src/4.1-fir_filter/
-	src/4.2-fft/
-	src/4.3-convolution/
-	src/4.4-matrix_multiplication/
-	src/5.1-object_detection/
-	src/5.2-cloud_screening/
+	src/4.1-dvbs2x_modulation/		-- TBA.
+	src/4.2-dvbs2x_demodulation/		-- TBA.
 	src/common/
 
 ## Benchmark source folder structure
