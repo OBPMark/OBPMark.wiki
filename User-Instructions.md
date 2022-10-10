@@ -33,21 +33,31 @@ Finally you can compile each of the benchmarks individually by using the makefil
 - **hip**    : Compiles the benchmark for GPU execution (HIP)
 - **clean**  : Cleans all of the object files and executables
 
+## Compile Configurations
+
+In the root of the project there is a folder called *config* that contains the configuration files for the compilation of the benchmarks. Each of the configuration files contains the compilation flags for the different versions of the benchmarks. The configuration files are:
+
+- **all.config**: Contains the common compilation folder location for all of the benchmarks as well as pointing to the configuration files for the different versions of the benchmarks.
+
+- **common.config**: Contains the common compilation flags for the shared C code for all of the benchmarks.
+
+- **cpu.config**: Contains the compilation flags for the CPU sequential version of the benchmarks.
+
+- **openmp.config**: Contains the compilation flags for the OpenMP version of the benchmarks including the default number of threads to use.
+
+- **cuda.config**: Contains the compilation flags for the CUDA version of the benchmarks including the compute capability of the GPU to use and path to the CUDA SDK.
+
+- **opencl.config**: Contains the compilation flags for the OpenCL version of the benchmarks including the OpenCL platform and path to the OpenCL SDK.
+
+- **hip.config**: Contains the compilation flags for the HIP version of the benchmarks including the HIP compiler and path to the HIP SDK.
+
 ## Dependencies
 
 The OBPMark benchmark uses CUDA, OpenCL and HIP for the GPU execution. So the installation of the CUDA, OpenCL and HIP SDK is required for the compilation of the GPU versions of the benchmarks and is a the user responsibility to install the correct version of the SDK for the GPU that is going to be used.
 
 The CPU and OpenMP versions of the benchmarks are only dependant on the C++ compiler and the OpenMP library.
 
-For the tools that are used for the verification of the results, only the tool *image_converter* that is written in Python 3 requires some dependencies. The dependencies are:
 
-- opencv-python >= 4.5.1.48
-- numpy >= 1.22.2
-- astropy >= 5.0.4
-
-All of the dependencies are also listed in the requirements.txt file.
-
-All of the tools functions and uses are described in the [Tools](Tools.md) page.
 
 ## Run Instructions
 
@@ -79,8 +89,14 @@ Some arguments are common to all of the benchmarks, these are:
 - **-t** : Print the execution time of the benchmark in human readable format.
 - **-c** : Print the execution time of the benchmark in CSV format.
 
-## Data Input Usage
+## Data Input
 
-## Data Input Generation
+All of the benchmarks have a predefined input data set that is used for the execution of the benchmark. The input data set is located in the data/input_data directory. Inside of the directory there the different folders for each of the benchmarks. Each benchmark have different requirements for the input data set, so the input data set for each of the benchmarks is described in the README.md file of each of the benchmarks.
 
 ## Validation
+
+All of the validation of the results is using the *diff* linux command. The golden  results of the benchmarks are stored in the data/verification_data directory. Inside of the directory there the different folders for each of the benchmarks golden results.
+
+Also in the project is a set of tools to ease the validation of the results. The tools are located in the tools/ directory. 
+
+All of the tools functions and uses are described in the [Tools](Tools.md) page.
