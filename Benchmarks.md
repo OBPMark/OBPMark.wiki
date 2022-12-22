@@ -52,7 +52,9 @@ TBA.
 In the "Standard Encryption Algorithms" benchmark is included to give an example of software encryption implementations of well-known and widely used encryption algorithms.
 
 ### Benchmark #3.1: AES Encryption
-The "AES Encryption" benchmark is base on the Advanced Encryption Standard (AES), Federal Information Processing Standards Special Publication 197 and CCSDS 3520-B-2, CCSDS Cryptographic Algorithms, Blue Book, Issue 2, Recommended Standard, August 2019 
+The "AES Encryption" benchmark is based on the Advanced Encryption Standard (AES), Federal Information Processing Standards Special Publication 197 and CCSDS 3520-B-2, CCSDS Cryptographic Algorithms, Blue Book, Issue 2, Recommended Standard, August 2019 
+
+This benchmark tests the compression of data in Counter Mode (CTR) and supporting all the possible key lengths as described in the aforementioned AES and CCSDS 3520-B-2 standards.
 
 ## Benchmark #4: Signal Processing 
 TBA.
