@@ -14,7 +14,7 @@ Frames from several acquisitions are pre-processed individually, then co-registe
 
 This benchmark follows a typical image processing pipeline, that simulates the processing of a single frame of data from a scientific remote sensing instrument. The processing pipeline includes the following steps resumed in the following figure:
 
-![1.1: Image Calibration and Correction ](/images/obpmark_pipeline-General_pipeline.drawio.png)
+![1.1: Image Calibration and Correction ](images/obpmark_pipeline-General_pipeline.drawio.png)
 
 
 ### Benchmark #1.2: Radar Image Processing
